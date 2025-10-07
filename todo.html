@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="eng"></html>
+<head>
+    <title> To Do </title>
+</head>
+<body>
+    <h1>To Do App</h1>
+    <input type="text" id="newtask">
+    <input type="button" id="addButton" value="button">
+    <ul id="tasklist"></ul>
+    
+    <script>
+        let addButton= document.getElementById("addButton");
+        let tasklist=document.getElementById("tasklist");
+        addButton.onclick= function () {
+            let taskField = document.getElementById("newtask");
+            let taskItem = document.createElement("li");
+            taskItem.innerText=taskField.value;
+            tasklist.appendChild(taskItem);
+            taskField.value= "";
+        }
+    </script>
+</body>
+</html>

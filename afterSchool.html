@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title After School Activity ></title>
+    <script src="https://unpkg.com/vue@2.7.8/dist/vue.js"></script>
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1 v-text="sitename"></h1>
+        </header>
+        <main>
+            <figure>
+                <img v-bind:src="product.image">
+            </figure>
+            <h2 v-text="product.subject"></h2>
+            <p v-text="product.location"></p>
+            <!-- the double curly "moustache" syntax can be used instead of v-text -->
+            <p>Price:{{product.price}}</p>
+        </main>
+    </div>
+    <script type="text/javascript">
+        var webstore=new Vue({
+            el:'#app',
+            data:{
+                sitename:'After School Club',
+                product:{
+                    id:1001,
+                    subject: "Physics",
+                    location:"Dublin",
+                    price:2000,
+                    image:"images/product-fullsize.png"
+                }
+            }
+        })
+    </script>
+</body>
+</html>

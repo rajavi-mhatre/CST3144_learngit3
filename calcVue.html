@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<head>
+    <title>Vue Calculator</title>
+    <script  src= "https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+</head>
+<body>
+    <div id="App">
+    <h1> My Vue Calculator! </h1>
+    <input  v-model="newcalc1">
+    <input v-model="newcalc2">
+    <button @click="add">Calculate</button>
+    <p>Answer={{result}}</p>
+</div>
+</body>
+<script>
+    let app=new Vue({
+        el:'#App',
+        data:{newcalc1:'',
+            newcalc2:'',
+            result:0
+        },
+        methods:{
+           add(){
+            this.result=parseFloat(this.newcalc1)+parseFloat(this.newcalc2);
+           }
+        }
+    })
+</script>
+</body>
+</html>

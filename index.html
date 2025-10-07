@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <title Week 1- Getting to know Vue.js! ></title>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+
+</head>
+<body>
+    <div id="app">
+    <p> {{message}}</p> <!-- what is this curly bracket called -->
+    </div>
+
+    <script>
+    var app=new Vue({
+    // what goes into making an app?
+    el:'#app',
+    // el has to be same as the div id
+    data:{
+        message:'Welcome to the module!'
+    }
+})
+app.message="I have changed the data"
+
+</script>
+</body>
+</html>

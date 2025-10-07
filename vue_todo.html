@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="eng"></html>
+<head>
+    <title> To Do </title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <script src= "https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+</head>
+<body>
+    <div id="App">
+    <h1>To Do App</h1>
+    <input type="text" id="newtask" v-model="newtask">
+    <button id="addButton" value="button" v-on:click="AddItem">
+    <ul id="tasklist"></ul>    
+    </div> 
+    <script>
+        let app=new Vue({
+            el: '#App',
+            data:{newtask: ''},
+            methods:{
+                addItem: function(){
+                    let newitem= document.createElement('li');
+                    newitem.innerText=app.newtask;
+                    document.getElementById('tasklist').appendChild(newitem)
+                    app.newtask='';
+                }
+            }
+        })
+    </script>
+</body>
+</html>
